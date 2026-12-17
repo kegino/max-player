@@ -42,3 +42,6 @@ export const WA = {
   faq: whatsappLink("- dúvidas"),
   blog: whatsappLink("- blog"),
 };
+
+
+export const CHECKOUT_URL = "https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=max-player";
