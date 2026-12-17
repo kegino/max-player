@@ -28,10 +28,10 @@ export const PLAN_FEATURES = [
 ];
 
 export const PLANS: Plan[] = [
-  { id: "mensal", name: "Mensal", price: "R$35", period: "1 mês de acesso", keyword: "Plano Mensal Lotus IPTV" },
-  { id: "trimestral", name: "Trimestral", price: "R$100", period: "3 meses de acesso", keyword: "Plano Trimestral Lotus IPTV" },
-  { id: "semestral", name: "Semestral", price: "R$170", period: "6 meses de acesso", keyword: "Plano Semestral Lotus IPTV" },
-  { id: "anual", name: "Anual", price: "R$300", period: "12 meses de acesso", keyword: "Plano Anual Lotus IPTV", featured: true, badge: "Mais escolhido" },
+  { id: "mensal", name: "Mensal", price: "R$35", period: "1 mês de acesso", keyword: "Plano Mensal Max Player" },
+  { id: "trimestral", name: "Trimestral", price: "R$100", period: "3 meses de acesso", keyword: "Plano Trimestral Max Player" },
+  { id: "semestral", name: "Semestral", price: "R$170", period: "6 meses de acesso", keyword: "Plano Semestral Max Player" },
+  { id: "anual", name: "Anual", price: "R$300", period: "12 meses de acesso", keyword: "Plano Anual Max Player", featured: true, badge: "Mais escolhido" },
 ];
 
 export function PlanCard({ plan }: { plan: Plan }) {
@@ -74,7 +74,7 @@ export function PlanCard({ plan }: { plan: Plan }) {
           variant={plan.featured ? "primary" : "whatsapp"}
         />
         <WhatsAppButton
-          keyword={`Teste ${plan.name} Lotus IPTV`}
+          keyword={`Teste ${plan.name} Max Player`}
           label="Fazer Teste Grátis"
           variant="ghost"
           size="sm"
